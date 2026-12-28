@@ -1,0 +1,14 @@
+{
+  "type": "fidworkblock:cooking",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:pickledvegetable"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_cibi:dried_pickled_greens",
+    "count": 1
+  },
+  "appliance": "dryer",
+  "cookingTime": 160
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:lychee"
+    },
+    {
+      "item": "flavor_immersed_daily:lycheejam"
+    },
+    {
+      "item": "flavor_immersed_daily:rawflourroll"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_cibi:lychee_cake_roll",
+    "count": 1
+  }
+}

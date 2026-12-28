@@ -1,0 +1,17 @@
+{
+  "type": "fidworkblock:cooking",
+  "appliance": "wok",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:rawflourpancake"
+    },
+    {
+      "item": "flavor_immersed_daily:garlic"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_cibi:garlic_flatbread",
+    "count": 1
+  },
+  "cookingTime": 0
+}

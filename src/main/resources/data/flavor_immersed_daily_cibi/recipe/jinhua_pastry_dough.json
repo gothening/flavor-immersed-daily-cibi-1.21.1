@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:rawflourpancake"
+    },
+    {
+      "item": "flavor_immersed_daily_cibi:dried_pickled_greens"
+    },
+    {
+      "item": "flavor_immersed_daily:meatpaste"
+    },
+    {
+      "item": "flavor_immersed_daily:sesameseed"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_cibi:jinhua_pastry_dough",
+    "count": 1
+  }
+}

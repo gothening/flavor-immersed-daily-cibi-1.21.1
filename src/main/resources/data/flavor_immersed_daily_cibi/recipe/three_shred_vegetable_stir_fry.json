@@ -1,0 +1,20 @@
+{
+  "type": "fidworkblock:cooking",
+  "appliance": "wok",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:shreddedcarrots"
+    },
+    {
+      "item": "flavor_immersed_daily:shreddedpotato_2"
+    },
+    {
+      "item": "flavor_immersed_daily:shreddercucumber"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_cibi:three_shred_vegetable_stir_fry",
+    "count": 1
+  },
+  "cookingTime": 0
+}

@@ -1,0 +1,20 @@
+{
+  "type": "fidworkblock:cooking",
+  "appliance": "wok",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:shreddedpotato_2"
+    },
+    {
+      "item": "flavor_immersed_daily:vinegar"
+    },
+    {
+      "item": "flavor_immersed_daily:redrepper"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_cibi:hot_and_sour_potato_shreds",
+    "count": 1
+  },
+  "cookingTime": 0
+}

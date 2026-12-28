@@ -1,0 +1,17 @@
+{
+  "type": "fidworkblock:cooking",
+  "appliance": "wok",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:scallion_2"
+    },
+    {
+      "item": "flavor_immersed_daily:rawdicedsheepmeat"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_cibi:scallion_lamb",
+    "count": 1
+  },
+  "cookingTime": 0
+}

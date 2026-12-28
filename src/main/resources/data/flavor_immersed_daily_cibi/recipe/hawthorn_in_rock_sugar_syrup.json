@@ -1,0 +1,21 @@
+{
+  "type": "fidworkblock:cooking",
+  "appliance": "pot",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:hawthorn"
+    },
+    {
+      "item": "flavor_immersed_daily:crystalsugar"
+    },
+    {
+      "item": "flavor_immersed_daily:tidywater"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_cibi:hawthorn_in_rock_sugar_syrup",
+    "count": 1
+  },
+  "cookingTime": 120,
+  "experience": 0.5
+}

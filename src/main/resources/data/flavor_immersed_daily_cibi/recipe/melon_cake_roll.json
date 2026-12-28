@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:sweetmelon"
+    },
+    {
+      "item": "flavor_immersed_daily:sweetmelonjam"
+    },
+    {
+      "item": "flavor_immersed_daily:rawflourroll"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_cibi:melon_cake_roll",
+    "count": 1
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "fidworkblock:cooking",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:lotusroot"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_cibi:steamed_lotus",
+    "count": 1
+  },
+  "appliance": "steambox",
+  "cookingTime": 200
+}

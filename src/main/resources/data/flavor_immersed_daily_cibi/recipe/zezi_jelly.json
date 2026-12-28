@@ -1,0 +1,17 @@
+{
+  "type": "fidworkblock:cooking",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily_cibi:zezi_starch"
+    },
+    {
+      "item": "flavor_immersed_daily:tidywater"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_cibi:zezi_jelly",
+    "count": 1
+  },
+  "appliance": "pot",
+  "cookingTime": 120
+}

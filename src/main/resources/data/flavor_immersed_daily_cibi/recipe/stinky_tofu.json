@@ -1,0 +1,14 @@
+{
+  "type": "fidworkblock:cooking",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily_cibi:fermented_tofu_base"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_cibi:stinky_tofu",
+    "count": 1
+  },
+  "appliance": "fryingpan",
+  "cookingTime": 60
+}

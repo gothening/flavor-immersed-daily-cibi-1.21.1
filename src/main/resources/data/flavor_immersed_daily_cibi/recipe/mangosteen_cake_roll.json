@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:mangosteen"
+    },
+    {
+      "item": "flavor_immersed_daily:mangosteenjam"
+    },
+    {
+      "item": "flavor_immersed_daily:rawflourroll"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_cibi:mangosteen_cake_roll",
+    "count": 1
+  }
+}

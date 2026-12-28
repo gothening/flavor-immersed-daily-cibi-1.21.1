@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:loquat"
+    },
+    {
+      "item": "flavor_immersed_daily:loquatjam"
+    },
+    {
+      "item": "flavor_immersed_daily:rawflourroll"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_cibi:loquat_cake_roll",
+    "count": 1
+  }
+}

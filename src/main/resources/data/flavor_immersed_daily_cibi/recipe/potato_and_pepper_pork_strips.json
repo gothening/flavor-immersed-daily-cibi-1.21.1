@@ -1,0 +1,23 @@
+{
+  "type": "fidworkblock:cooking",
+  "appliance": "wok",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:rawdicedpigmeat_2"
+    },
+    {
+      "item": "flavor_immersed_daily:soy"
+    },
+    {
+      "item": "flavor_immersed_daily:dicedsweetpepper"
+    },
+    {
+      "item": "flavor_immersed_daily:shreddedpotato_2"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_cibi:potato_and_pepper_pork_strips",
+    "count": 1
+  },
+  "cookingTime": 0
+}

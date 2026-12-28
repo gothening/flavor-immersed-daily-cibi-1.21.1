@@ -1,0 +1,23 @@
+{
+  "type": "fidworkblock:cooking",
+  "appliance": "wok",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:rawdicedpigmeat_2"
+    },
+    {
+      "item": "flavor_immersed_daily:sweetflourasuve"
+    },
+    {
+      "item": "flavor_immersed_daily:scallion_2"
+    },
+    {
+      "item": "flavor_immersed_daily:shreddercucumber"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_cibi:beijing_pork_in_sweet_bean_sauce",
+    "count": 1
+  },
+  "cookingTime": 0
+}

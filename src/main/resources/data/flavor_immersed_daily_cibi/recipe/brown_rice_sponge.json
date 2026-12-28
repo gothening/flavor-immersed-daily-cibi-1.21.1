@@ -1,0 +1,14 @@
+{
+  "type": "fidworkblock:cooking",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily_cibi:rice_sponge_batter"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_cibi:brown_rice_sponge",
+    "count": 1
+  },
+  "appliance": "steambox",
+  "cookingTime": 200
+}

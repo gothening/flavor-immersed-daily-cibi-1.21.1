@@ -1,0 +1,24 @@
+{
+  "type": "fidworkblock:cooking",
+  "appliance": "pot",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:pear"
+    },
+    {
+      "item": "flavor_immersed_daily:tremella"
+    },
+    {
+      "item": "flavor_immersed_daily:crystalsugar"
+    },
+    {
+      "item": "flavor_immersed_daily:tidywater"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_cibi:pear_and_tremella_sweet_soup",
+    "count": 1
+  },
+  "cookingTime": 120,
+  "experience": 0.5
+}

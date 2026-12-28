@@ -1,0 +1,21 @@
+{
+  "type": "fidworkblock:cooking",
+  "appliance": "pot",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:dicedchineseyam"
+    },
+    {
+      "item": "flavor_immersed_daily:rawchickenpiecepiece"
+    },
+    {
+      "item": "flavor_immersed_daily:tidywater"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_cibi:chicken_stew_with_chinese_yam",
+    "count": 1
+  },
+  "cookingTime": 120,
+  "experience": 0.5
+}

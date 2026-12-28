@@ -1,0 +1,20 @@
+{
+  "type": "fidworkblock:cooking",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:picedtoufu"
+    },
+    {
+      "item": "flavor_immersed_daily:probiotics"
+    },
+    {
+      "item": "flavor_immersed_daily:saltywater"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_cibi:fermented_tofu_base",
+    "count": 1
+  },
+  "appliance": "jar",
+  "cookingTime": 40
+}

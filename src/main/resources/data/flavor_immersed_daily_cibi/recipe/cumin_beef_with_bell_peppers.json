@@ -1,0 +1,20 @@
+{
+  "type": "fidworkblock:cooking",
+  "appliance": "wok",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:dicedsweetpepper"
+    },
+    {
+      "item": "flavor_immersed_daily:cumin"
+    },
+    {
+      "item": "flavor_immersed_daily:rawdicedcattlemeat"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_cibi:cumin_beef_with_bell_peppers",
+    "count": 1
+  },
+  "cookingTime": 0
+}

@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "conditions": [
+        {
+          "condition": "minecraft:block_state_property",
+          "block": "flavor_immersed_daily_cibi:snow_fungus_salad",
+          "properties": {
+            "stage": "0"
+          }
+        },
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "flavor_immersed_daily_cibi:snow_fungus_salad"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "flavor_immersed_daily:blocks/preservedeggsalad"
+}

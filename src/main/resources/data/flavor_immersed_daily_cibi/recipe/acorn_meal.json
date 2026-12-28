@@ -1,0 +1,14 @@
+{
+  "type": "fidworkblock:cooking",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily_cibi:oak_nuts"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_cibi:acorn_meal",
+    "count": 1
+  },
+  "appliance": "mortar",
+  "cookingTime": 0
+}

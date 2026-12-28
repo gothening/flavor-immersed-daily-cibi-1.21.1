@@ -1,0 +1,17 @@
+{
+  "type": "fidworkblock:cooking",
+  "appliance": "wok",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:cutchinesecabbage"
+    },
+    {
+      "item": "flavor_immersed_daily:vinegar"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_cibi:vinegar_fried_napa_cabbage",
+    "count": 1
+  },
+  "cookingTime": 0
+}

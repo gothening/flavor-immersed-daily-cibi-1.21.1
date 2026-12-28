@@ -1,0 +1,17 @@
+{
+  "type": "fidworkblock:cooking",
+  "appliance": "wok",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:rawflourpancake"
+    },
+    {
+      "item": "flavor_immersed_daily:sesameseed"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_cibi:sesame_flatbread",
+    "count": 1
+  },
+  "cookingTime": 0
+}

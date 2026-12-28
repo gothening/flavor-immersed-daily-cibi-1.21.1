@@ -1,0 +1,17 @@
+{
+  "type": "fidworkblock:cooking",
+  "appliance": "wok",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:dicedonion"
+    },
+    {
+      "item": "flavor_immersed_daily:rawdicedcattlemeat"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_cibi:onion_and_beef",
+    "count": 1
+  },
+  "cookingTime": 0
+}

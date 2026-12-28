@@ -1,0 +1,17 @@
+{
+  "type": "fidworkblock:cooking",
+  "appliance": "wok",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:dicedpotato"
+    },
+    {
+      "item": "flavor_immersed_daily:salteggyolk"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_cibi:salted_yolk_potatoes",
+    "count": 1
+  },
+  "cookingTime": 0
+}

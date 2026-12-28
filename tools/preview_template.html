@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>烟火南山：有味是清欢</title>
+<style>
+:root { color-scheme: light; font-family: "Microsoft YaHei UI", "PingFang SC", system-ui, sans-serif; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #f3efe6; color: #302419; }
+main { width: min(100% - 2rem, 66rem); margin: 2.5rem auto; }
+h1 { font-size: clamp(1.5rem, 4vw, 2.3rem); margin: 0 0 1.4rem; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 29rem), 1fr)); gap: 1rem; }
+article { padding: 1rem; border: 1px solid #d9cbb6; border-radius: .8rem; background: #fffcf6; }
+h2 { display: flex; flex-wrap: wrap; align-items: baseline; gap: .2rem .65rem; margin: 0; font-size: 1.3rem; }
+h2 span { color: #695744; font-size: .85rem; font-weight: 500; }
+.prototype, .ingredient { margin: .55rem 0; }
+.prototype, figcaption { color: #665748; font-size: .85rem; }
+.ingredient { margin: .9rem 0 0; font-weight: 600; }
+.ingredient span { padding: 0 .15rem; color: #805517; }
+.images { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .5rem; text-align: center; }
+figure { margin: 0; min-width: 0; }
+figure img {
+  display: block; width: 128px; height: 128px; margin: 0 auto .4rem;
+  image-rendering: pixelated; border-radius: .35rem;
+  background: repeating-conic-gradient(#332f2b 0% 25%, #413a33 0% 50%) 0 0 / 16px 16px;
+}
+@media (max-width: 490px) { figure img { width: 96px; height: 96px; } }
+@media (max-width: 390px) { figure img { width: 80px; height: 80px; } }
+@media (max-width: 320px) {
+  main { width: calc(100% - 1rem); margin-block: 1rem; }
+  article { padding: .65rem; }
+  figure img { width: 64px; height: 64px; }
+}
+code { overflow-wrap:anywhere; color:#765033 }
+nav { position:sticky; top:0; background:#f3efe6; padding:12px 0; z-index:2 }
+select { font:inherit; padding:6px 14px; border-radius:8px }
+[hidden] {display:none!important}
+</style>
+</head>
+<body>
+<main>
+<h1>烟火南山：有味是清欢</h1>
+<nav><label>联动筛选 <select id="filter">
+<option value="all">全部菜品</option><option value="">本体独立内容</option>
+<option value="argo">FIDA</option><option value="mari">Mari</option>
+<option value="potus">Potus</option><option value="fruit">Fruit</option>
+<option value="multi">多附属联合联动</option></select></label></nav>
+<!-- DISHES -->
+<h2>仅新增配方的调味替换</h2>
+<div class="grid">
+<!-- EXTRAS -->
+</div>
+</main>
+<script>
+document.querySelector('#filter').onchange = function () {
+  for (const grid of document.querySelectorAll('.grid')) {
+    let count = 0;
+    for (const card of grid.children) {
+      const mods = card.dataset.mods.split(' ').filter(Boolean);
+      card.hidden = !(this.value === 'all' || (this.value === 'multi' ? mods.length > 1 :
+        this.value ? mods.includes('flavor_immersed_daily_' + this.value) : !mods.length));
+      if (!card.hidden) count++;
+    }
+    const heading = grid.previousElementSibling;
+    heading.hidden = grid.hidden = !count;
+    heading.textContent = heading.textContent.split(' · ')[0] + ' · ' + count;
+  }
+};
+</script>
+</body>
+</html>

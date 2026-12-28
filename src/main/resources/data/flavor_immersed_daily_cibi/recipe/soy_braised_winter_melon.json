@@ -1,0 +1,17 @@
+{
+  "type": "fidworkblock:cooking",
+  "appliance": "wok",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:dicedwaxgourd"
+    },
+    {
+      "item": "flavor_immersed_daily:soy"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_cibi:soy_braised_winter_melon",
+    "count": 1
+  },
+  "cookingTime": 0
+}

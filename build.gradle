@@ -1,0 +1,61 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.148'
+}
+
+group = 'com.flavor_immersed_daily_cibi'
+version = '0.3.1'
+base.archivesName = 'flavor_immersed_daily_cibi-1.21.1'
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+neoForge {
+    version = '21.1.219'
+    mods {
+        flavor_immersed_daily_cibi {
+            sourceSet sourceSets.main
+        }
+    }
+}
+
+def neoMavenMirror = providers.gradleProperty('neoMavenMirror')
+if (neoMavenMirror.isPresent()) {
+    repositories.withType(MavenArtifactRepository).configureEach { repo ->
+        if (repo.url?.host == 'maven.neoforged.net' && repo.url.path.startsWith('/releases')) {
+            repo.url = uri(neoMavenMirror.get())
+        }
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+tasks.withType(AbstractArchiveTask).configureEach {
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+}
+tasks.named('processResources', ProcessResources) {
+    inputs.property 'version', project.version
+    filesMatching('META-INF/neoforge.mods.toml') {
+        expand version: project.version
+    }
+}
+
+def fidJar = providers.gradleProperty('fidJar')
+dependencies { compileOnly files(fidJar) }
+def python = providers.gradleProperty('python').orElse('python')
+def verifyVariants = tasks.register('verifyVariants', Exec) {
+    workingDir projectDir
+    doFirst {
+        if (!fidJar.isPresent()) {
+            throw new GradleException('Set -PfidJar to the audited Flavor Immersed Daily 2026.11.26 JAR.')
+        }
+        commandLine python.get(), 'tools/variants.py', '--check', fidJar.get()
+    }
+}
+tasks.named('jar') { dependsOn verifyVariants }
+tasks.named('check') { dependsOn verifyVariants }
+
+ext.fidMinecraft = '1.21.1'
+ext.fidChinese = '有味是清欢'
+ext.fidEnglish = 'cibi'
+apply from: 'fid-release.gradle'

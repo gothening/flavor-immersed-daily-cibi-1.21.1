@@ -1,0 +1,17 @@
+{
+  "type": "fidworkblock:cooking",
+  "appliance": "wok",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:cornseed"
+    },
+    {
+      "item": "flavor_immersed_daily:pea"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_cibi:peas_and_corn",
+    "count": 1
+  },
+  "cookingTime": 0
+}

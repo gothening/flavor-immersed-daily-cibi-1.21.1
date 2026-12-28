@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:pear"
+    },
+    {
+      "item": "flavor_immersed_daily:pearjam"
+    },
+    {
+      "item": "flavor_immersed_daily:rawflourroll"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_cibi:pear_cake_roll",
+    "count": 1
+  }
+}

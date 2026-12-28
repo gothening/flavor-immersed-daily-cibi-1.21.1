@@ -1,0 +1,17 @@
+{
+  "type": "fidworkblock:cooking",
+  "appliance": "wok",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:picedtoufu"
+    },
+    {
+      "item": "flavor_immersed_daily:fragrantmushroom"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_cibi:tofu_with_shiitake",
+    "count": 1
+  },
+  "cookingTime": 0
+}

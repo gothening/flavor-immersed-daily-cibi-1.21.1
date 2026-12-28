@@ -1,0 +1,17 @@
+{
+  "type": "fidworkblock:cooking",
+  "appliance": "wok",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:fragrantmushroom"
+    },
+    {
+      "item": "flavor_immersed_daily:rawchickenpiecepiece"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_cibi:shiitake_chicken",
+    "count": 1
+  },
+  "cookingTime": 0
+}

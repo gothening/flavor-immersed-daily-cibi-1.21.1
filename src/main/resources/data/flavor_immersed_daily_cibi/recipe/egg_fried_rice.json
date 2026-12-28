@@ -1,0 +1,17 @@
+{
+  "type": "fidworkblock:cooking",
+  "appliance": "wok",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:rice"
+    },
+    {
+      "item": "flavor_immersed_daily:eggliquid"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_cibi:egg_fried_rice",
+    "count": 1
+  },
+  "cookingTime": 0
+}

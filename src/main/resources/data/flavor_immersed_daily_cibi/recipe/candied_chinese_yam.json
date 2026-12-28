@@ -1,0 +1,20 @@
+{
+  "type": "fidworkblock:cooking",
+  "appliance": "wok",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:dicedchineseyam"
+    },
+    {
+      "item": "flavor_immersed_daily:dicedchineseyam"
+    },
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_cibi:candied_chinese_yam",
+    "count": 1
+  },
+  "cookingTime": 0
+}

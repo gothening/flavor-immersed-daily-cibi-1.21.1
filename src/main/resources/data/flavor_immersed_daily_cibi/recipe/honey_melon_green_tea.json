@@ -1,0 +1,20 @@
+{
+  "type": "fidworkblock:cooking",
+  "appliance": "teapot",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:tidywater"
+    },
+    {
+      "item": "flavor_immersed_daily:drygreentea"
+    },
+    {
+      "item": "flavor_immersed_daily:sweetmelon_1"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_cibi:honey_melon_green_tea",
+    "count": 2
+  },
+  "cookingTime": 40
+}

@@ -1,0 +1,17 @@
+{
+  "type": "fidworkblock:cooking",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:sesameseed"
+    },
+    {
+      "item": "flavor_immersed_daily:concentratedsyrup"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_cibi:sesame_brittle",
+    "count": 1
+  },
+  "appliance": "wok",
+  "cookingTime": 0
+}

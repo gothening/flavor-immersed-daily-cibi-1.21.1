@@ -1,0 +1,20 @@
+{
+  "type": "fidworkblock:cooking",
+  "appliance": "pressurecooker",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:polishedglutinousrice_2"
+    },
+    {
+      "item": "flavor_immersed_daily:tidywater"
+    },
+    {
+      "item": "flavor_immersed_daily:curedmeat"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_cibi:sticky_rice_congee_with_cured_pork",
+    "count": 1
+  },
+  "cookingTime": 120
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:dragonfruit"
+    },
+    {
+      "item": "flavor_immersed_daily:dragonfruitjam"
+    },
+    {
+      "item": "flavor_immersed_daily:rawflourroll"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_cibi:dragon_fruit_cake_roll",
+    "count": 1
+  }
+}

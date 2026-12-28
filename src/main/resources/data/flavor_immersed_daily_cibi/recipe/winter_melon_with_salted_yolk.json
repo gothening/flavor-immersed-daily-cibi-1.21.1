@@ -1,0 +1,17 @@
+{
+  "type": "fidworkblock:cooking",
+  "appliance": "wok",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:dicedwaxgourd"
+    },
+    {
+      "item": "flavor_immersed_daily:salteggyolk"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_cibi:winter_melon_with_salted_yolk",
+    "count": 1
+  },
+  "cookingTime": 0
+}

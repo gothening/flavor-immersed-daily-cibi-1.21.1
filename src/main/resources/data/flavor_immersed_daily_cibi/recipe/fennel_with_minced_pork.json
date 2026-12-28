@@ -1,0 +1,17 @@
+{
+  "type": "fidworkblock:cooking",
+  "appliance": "wok",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:meatpaste"
+    },
+    {
+      "item": "flavor_immersed_daily:fennel"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_cibi:fennel_with_minced_pork",
+    "count": 1
+  },
+  "cookingTime": 0
+}

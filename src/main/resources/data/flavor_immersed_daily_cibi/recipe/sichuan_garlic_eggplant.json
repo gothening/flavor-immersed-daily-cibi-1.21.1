@@ -1,0 +1,23 @@
+{
+  "type": "fidworkblock:cooking",
+  "appliance": "wok",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:shredderabuergine"
+    },
+    {
+      "item": "flavor_immersed_daily:ginger"
+    },
+    {
+      "item": "flavor_immersed_daily:blackfungus"
+    },
+    {
+      "item": "flavor_immersed_daily:shreddedcarrots"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_cibi:sichuan_garlic_eggplant",
+    "count": 1
+  },
+  "cookingTime": 0
+}

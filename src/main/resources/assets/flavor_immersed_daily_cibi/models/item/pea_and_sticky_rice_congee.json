@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "flavor_immersed_daily_cibi:item/pea_and_sticky_rice_congee"
+  }
+}

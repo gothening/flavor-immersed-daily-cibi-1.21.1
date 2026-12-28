@@ -1,0 +1,17 @@
+{
+  "type": "fidworkblock:cooking",
+  "appliance": "wok",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:dicedsweetpepper"
+    },
+    {
+      "item": "flavor_immersed_daily:dicedpleurotuseryngii"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_cibi:bell_pepper_with_king_oyster_mushrooms",
+    "count": 1
+  },
+  "cookingTime": 0
+}

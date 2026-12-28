@@ -1,0 +1,20 @@
+{
+  "type": "fidworkblock:cooking",
+  "appliance": "wok",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:blackfungus"
+    },
+    {
+      "item": "flavor_immersed_daily:slicedcucumber"
+    },
+    {
+      "item": "flavor_immersed_daily:rawdicedpigmeat"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_cibi:pork_with_wood_ear_and_cucumber",
+    "count": 1
+  },
+  "cookingTime": 0
+}

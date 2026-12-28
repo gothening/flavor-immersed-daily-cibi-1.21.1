@@ -1,0 +1,20 @@
+{
+  "type": "fidworkblock:cooking",
+  "appliance": "wok",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:slicedabuergine"
+    },
+    {
+      "item": "flavor_immersed_daily:slicedabuergine"
+    },
+    {
+      "item": "flavor_immersed_daily:sesamepowder"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_cibi:eggplant_in_sesame_sauce",
+    "count": 1
+  },
+  "cookingTime": 0
+}

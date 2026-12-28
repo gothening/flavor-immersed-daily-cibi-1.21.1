@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:fermentedflourpaste"
+    },
+    {
+      "item": "flavor_immersed_daily:brownsugar"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_cibi:brown_sugar_dough",
+    "count": 1
+  }
+}

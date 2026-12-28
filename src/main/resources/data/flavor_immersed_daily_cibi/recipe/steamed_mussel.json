@@ -1,0 +1,20 @@
+{
+  "type": "fidworkblock:cooking",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily_mari:raw_blue_mussel"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_cibi:steamed_mussel",
+    "count": 1
+  },
+  "appliance": "steambox",
+  "cookingTime": 200,
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "flavor_immersed_daily_mari"
+    }
+  ]
+}

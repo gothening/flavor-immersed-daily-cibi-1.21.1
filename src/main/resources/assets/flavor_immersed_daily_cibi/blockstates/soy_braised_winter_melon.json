@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "stage=0": {
+      "model": "flavor_immersed_daily_cibi:block/soy_braised_winter_melon_stage0"
+    },
+    "stage=1": {
+      "model": "flavor_immersed_daily_cibi:block/soy_braised_winter_melon_stage1"
+    },
+    "stage=2": {
+      "model": "flavor_immersed_daily_cibi:block/soy_braised_winter_melon_stage2"
+    }
+  }
+}

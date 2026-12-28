@@ -1,0 +1,20 @@
+{
+  "type": "fidworkblock:cooking",
+  "appliance": "wok",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:dicedbroccoil"
+    },
+    {
+      "item": "flavor_immersed_daily:dicedbroccoil"
+    },
+    {
+      "item": "flavor_immersed_daily:garlic"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_cibi:garlic_broccoli",
+    "count": 1
+  },
+  "cookingTime": 0
+}

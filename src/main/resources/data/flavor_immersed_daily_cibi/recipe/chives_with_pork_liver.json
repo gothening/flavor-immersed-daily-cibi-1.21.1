@@ -1,0 +1,17 @@
+{
+  "type": "fidworkblock:cooking",
+  "appliance": "wok",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:chinesechives"
+    },
+    {
+      "item": "flavor_immersed_daily:rawpigliver"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_cibi:chives_with_pork_liver",
+    "count": 1
+  },
+  "cookingTime": 0
+}

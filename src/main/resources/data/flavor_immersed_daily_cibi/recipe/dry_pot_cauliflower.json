@@ -1,0 +1,17 @@
+{
+  "type": "fidworkblock:cooking",
+  "appliance": "wok",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:dicedcauliflower"
+    },
+    {
+      "item": "flavor_immersed_daily:redrepper"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_cibi:dry_pot_cauliflower",
+    "count": 1
+  },
+  "cookingTime": 0
+}

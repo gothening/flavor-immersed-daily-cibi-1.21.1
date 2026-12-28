@@ -1,0 +1,17 @@
+{
+  "type": "fidworkblock:cooking",
+  "appliance": "wok",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:dicedpickledvegetable"
+    },
+    {
+      "item": "flavor_immersed_daily:drypowderstrip"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_cibi:pickled_cabbage_with_starch_noodles",
+    "count": 1
+  },
+  "cookingTime": 0
+}

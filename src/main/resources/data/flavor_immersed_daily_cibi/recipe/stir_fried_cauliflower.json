@@ -1,0 +1,20 @@
+{
+  "type": "fidworkblock:cooking",
+  "appliance": "wok",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:dicedcauliflower"
+    },
+    {
+      "item": "flavor_immersed_daily:dicedcauliflower"
+    },
+    {
+      "item": "flavor_immersed_daily:dicedcauliflower"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_cibi:stir_fried_cauliflower",
+    "count": 1
+  },
+  "cookingTime": 0
+}

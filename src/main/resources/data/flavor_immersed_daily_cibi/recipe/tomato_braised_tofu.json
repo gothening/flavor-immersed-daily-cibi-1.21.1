@@ -1,0 +1,17 @@
+{
+  "type": "fidworkblock:cooking",
+  "appliance": "wok",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:picedtoufu"
+    },
+    {
+      "item": "flavor_immersed_daily:dicedtomato"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_cibi:tomato_braised_tofu",
+    "count": 1
+  },
+  "cookingTime": 0
+}

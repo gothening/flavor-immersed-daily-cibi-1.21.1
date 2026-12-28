@@ -1,0 +1,17 @@
+{
+  "type": "fidworkblock:cooking",
+  "appliance": "wok",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:eggliquid"
+    },
+    {
+      "item": "flavor_immersed_daily:dicedsweetpepper"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_cibi:green_pepper_scrambled_eggs",
+    "count": 1
+  },
+  "cookingTime": 0
+}

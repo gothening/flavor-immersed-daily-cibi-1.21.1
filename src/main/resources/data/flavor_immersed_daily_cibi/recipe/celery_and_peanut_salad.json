@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:dicedcelery"
+    },
+    {
+      "item": "flavor_immersed_daily:vinegar"
+    },
+    {
+      "item": "flavor_immersed_daily:friedpeanuts"
+    },
+    {
+      "item": "flavor_immersed_daily:garlicpowder"
+    },
+    {
+      "item": "flavor_immersed_daily:groundpowder"
+    },
+    {
+      "item": "flavor_immersed_daily:soy"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_cibi:celery_and_peanut_salad",
+    "count": 1
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:rawflourpancake"
+    },
+    {
+      "item": "flavor_immersed_daily:sesameseed"
+    },
+    {
+      "item": "flavor_immersed_daily:cookingoil"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_cibi:sesame_bread_dough",
+    "count": 1
+  }
+}

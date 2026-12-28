@@ -1,0 +1,17 @@
+{
+  "type": "fidworkblock:cooking",
+  "appliance": "wok",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:rawdicedpigmeat_2"
+    },
+    {
+      "item": "flavor_immersed_daily:dicedcelery"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_cibi:celery_with_shredded_pork",
+    "count": 1
+  },
+  "cookingTime": 0
+}

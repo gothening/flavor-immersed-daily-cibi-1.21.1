@@ -1,0 +1,14 @@
+{
+  "type": "fidworkblock:cooking",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily_cibi:brown_sugar_dough"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_cibi:brown_sugar_bun",
+    "count": 1
+  },
+  "appliance": "steambox",
+  "cookingTime": 200
+}

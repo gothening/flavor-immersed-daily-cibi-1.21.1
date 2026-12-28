@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "flavor_immersed_daily_cibi:item/millet_and_sweet_potato_congee"
+  }
+}

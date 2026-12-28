@@ -1,0 +1,20 @@
+{
+  "type": "fidworkblock:cooking",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily_mari:raw_chinese_razor_clam"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_cibi:steamed_razor",
+    "count": 1
+  },
+  "appliance": "steambox",
+  "cookingTime": 200,
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "flavor_immersed_daily_mari"
+    }
+  ]
+}

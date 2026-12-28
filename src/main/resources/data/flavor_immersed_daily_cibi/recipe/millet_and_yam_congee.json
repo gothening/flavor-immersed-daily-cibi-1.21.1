@@ -1,0 +1,20 @@
+{
+  "type": "fidworkblock:cooking",
+  "appliance": "pressurecooker",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:millet_grain"
+    },
+    {
+      "item": "flavor_immersed_daily:tidywater"
+    },
+    {
+      "item": "flavor_immersed_daily:dicedchineseyam"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_cibi:millet_and_yam_congee",
+    "count": 1
+  },
+  "cookingTime": 120
+}

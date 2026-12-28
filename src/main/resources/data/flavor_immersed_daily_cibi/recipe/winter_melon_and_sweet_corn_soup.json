@@ -1,0 +1,21 @@
+{
+  "type": "fidworkblock:cooking",
+  "appliance": "pot",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:dicedwaxgourd"
+    },
+    {
+      "item": "flavor_immersed_daily:cornseed"
+    },
+    {
+      "item": "flavor_immersed_daily:tidywater"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_cibi:winter_melon_and_sweet_corn_soup",
+    "count": 1
+  },
+  "cookingTime": 120,
+  "experience": 0.5
+}

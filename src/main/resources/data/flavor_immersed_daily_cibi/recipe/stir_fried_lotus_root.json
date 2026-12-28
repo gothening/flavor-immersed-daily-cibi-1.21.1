@@ -1,0 +1,20 @@
+{
+  "type": "fidworkblock:cooking",
+  "appliance": "wok",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:slicedlotusroot"
+    },
+    {
+      "item": "flavor_immersed_daily:slicedlotusroot"
+    },
+    {
+      "item": "flavor_immersed_daily:slicedlotusroot"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_cibi:stir_fried_lotus_root",
+    "count": 1
+  },
+  "cookingTime": 0
+}

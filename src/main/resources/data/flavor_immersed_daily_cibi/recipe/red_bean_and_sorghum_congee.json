@@ -1,0 +1,20 @@
+{
+  "type": "fidworkblock:cooking",
+  "appliance": "pressurecooker",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:kaolianggrain"
+    },
+    {
+      "item": "flavor_immersed_daily:tidywater"
+    },
+    {
+      "item": "flavor_immersed_daily:red_bean_block"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_cibi:red_bean_and_sorghum_congee",
+    "count": 1
+  },
+  "cookingTime": 120
+}

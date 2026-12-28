@@ -1,0 +1,20 @@
+{
+  "type": "fidworkblock:cooking",
+  "appliance": "wok",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:rawdicedcattlemeat"
+    },
+    {
+      "item": "flavor_immersed_daily:dicedsweetpepper"
+    },
+    {
+      "item": "flavor_immersed_daily:redrepper"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_cibi:two_pepper_beef",
+    "count": 1
+  },
+  "cookingTime": 0
+}

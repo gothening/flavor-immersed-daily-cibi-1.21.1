@@ -1,0 +1,17 @@
+{
+  "type": "fidworkblock:cooking",
+  "appliance": "wok",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:beansprout"
+    },
+    {
+      "item": "flavor_immersed_daily:chinesechives"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_cibi:chives_and_bean_sprouts",
+    "count": 1
+  },
+  "cookingTime": 0
+}

@@ -1,0 +1,21 @@
+{
+  "type": "fidworkblock:cooking",
+  "appliance": "pot",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:cutchinesecabbage"
+    },
+    {
+      "item": "flavor_immersed_daily:rawpigstreakypork"
+    },
+    {
+      "item": "flavor_immersed_daily:tidywater"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_cibi:napa_cabbage_and_pork_belly",
+    "count": 1
+  },
+  "cookingTime": 120,
+  "experience": 0.5
+}

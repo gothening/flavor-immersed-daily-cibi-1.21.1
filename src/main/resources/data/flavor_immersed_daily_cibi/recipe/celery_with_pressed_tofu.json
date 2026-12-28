@@ -1,0 +1,17 @@
+{
+  "type": "fidworkblock:cooking",
+  "appliance": "wok",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:dicedcelery"
+    },
+    {
+      "item": "flavor_immersed_daily:driedtoufu"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_cibi:celery_with_pressed_tofu",
+    "count": 1
+  },
+  "cookingTime": 0
+}

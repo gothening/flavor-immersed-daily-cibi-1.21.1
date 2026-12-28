@@ -1,0 +1,23 @@
+{
+  "type": "fidworkblock:cooking",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:rawpigstreakypork"
+    },
+    {
+      "item": "flavor_immersed_daily:soy"
+    },
+    {
+      "item": "flavor_immersed_daily:brownsugar"
+    },
+    {
+      "item": "flavor_immersed_daily:scallion_2"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_cibi:dongpo_pork",
+    "count": 1
+  },
+  "appliance": "pot",
+  "cookingTime": 120
+}
